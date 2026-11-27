@@ -1,5 +1,5 @@
 ### EX5 Information Retrieval Using Boolean Model in Python
-### DATE: 
+### DATE: 20-11-2026
 ### AIM: To implement Information Retrieval Using Boolean Model in Python.
 ### Description:
 <div align = "justify">
@@ -22,48 +22,48 @@ The Boolean model in Information Retrieval (IR) is a fundamental model used for 
     <p>c) For each term in the query, it retrieves documents containing that term and performs Boolean operations (AND, OR, NOT) based on the query's structure.
 
 ### Program:
+```
+   import numpy as np
+import pandas as pd
+class BooleanRetrieval:
+    def __init__(self):
+        self.index = {}
+        self.documents_matrix = None
 
-    import numpy as np
-    import pandas as pd
-    class BooleanRetrieval:
-        def __init__(self):
-            self.index = {}
-            self.documents_matrix = None
+def index_document(self, doc_id, text):
+    terms = text.lower().split()
+    print("Document -", doc_id, terms)
 
-    def index_document(self, doc_id, text):
-        terms = text.lower().split()
-        print("Document -", doc_id, terms)
+    for term in terms:
+        if term not in self.index:
+            self.index[term] = set()
+        self.index[term].add(doc_id)
 
-        for term in terms:
-            if term not in self.index:
-                self.index[term] = set()
-            self.index[term].add(doc_id)
+def create_documents_matrix(self, documents):
+    terms = list(self.index.keys())
+    num_docs = len(documents)
+    num_terms = len(terms)
 
-    def create_documents_matrix(self, documents):
-        terms = list(self.index.keys())
-        num_docs = len(documents)
-        num_terms = len(terms)
+    self.documents_matrix = np.zeros((num_docs, num_terms), dtype=int)
 
-        self.documents_matrix = np.zeros((num_docs, num_terms), dtype=int)
+    for i, (doc_id, text) in enumerate(documents.items()):
+        doc_terms = text.lower().split()
+        for term in doc_terms:
+            if term in self.index:
+                term_id = terms.index(term)
+                self.documents_matrix[i, term_id] = 1
 
-        for i, (doc_id, text) in enumerate(documents.items()):
-            doc_terms = text.lower().split()
-            for term in doc_terms:
-                if term in self.index:
-                    term_id = terms.index(term)
-                    self.documents_matrix[i, term_id] = 1
+def print_documents_matrix_table(self):
+    df = pd.DataFrame(self.documents_matrix, columns=self.index.keys())
+    print(df)
 
-    def print_documents_matrix_table(self):
-        df = pd.DataFrame(self.documents_matrix, columns=self.index.keys())
-        print(df)
+def print_all_terms(self):
+    print("All terms in the documents:")
+    print(list(self.index.keys()))
 
-    def print_all_terms(self):
-        print("All terms in the documents:")
-        print(list(self.index.keys()))
-
-    def boolean_search(self, query):
-        # TYPE YOUR CODE HERE
-
+def boolean_search(self, query):
+    # TYPE YOUR CODE HERE
+```
 if __name__ == "__main__":
     indexer = BooleanRetrieval()
 
@@ -90,4 +90,15 @@ if __name__ == "__main__":
 
 ### Output:
 
+### OR
+<img width="1041" height="303" alt="713108927-e2a57a32-1729-482f-bf9c-9bf2493d8160" src="https://github.com/user-attachments/assets/69978212-d9d7-495e-994f-80adc4a0b4f0" />
+### AND
+<img width="1055" height="312" alt="713109083-c899f2a8-d3c4-4841-8e8c-8696540e1def" src="https://github.com/user-attachments/assets/259517b2-8a75-474c-9ac4-e0d666f46aca" />
+### NOT
+<img width="1051" height="313" alt="713109349-5b3cd9b8-7aa0-460e-b228-99e71a14268b" src="https://github.com/user-attachments/assets/1ff683cd-d929-4340-81af-c561d612ebdc" />
+
+
+
 ### Result:
+
+Thus, Implementation of Information Retrieval Using Boolean Model in Python is successfully completed.
