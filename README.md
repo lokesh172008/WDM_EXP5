@@ -92,9 +92,13 @@ if __name__ == "__main__":
 
 ### OR
 <img width="1041" height="303" alt="713108927-e2a57a32-1729-482f-bf9c-9bf2493d8160" src="https://github.com/user-attachments/assets/69978212-d9d7-495e-994f-80adc4a0b4f0" />
+
 ### AND
+
 <img width="1055" height="312" alt="713109083-c899f2a8-d3c4-4841-8e8c-8696540e1def" src="https://github.com/user-attachments/assets/259517b2-8a75-474c-9ac4-e0d666f46aca" />
+
 ### NOT
+
 <img width="1051" height="313" alt="713109349-5b3cd9b8-7aa0-460e-b228-99e71a14268b" src="https://github.com/user-attachments/assets/1ff683cd-d929-4340-81af-c561d612ebdc" />
 
 
